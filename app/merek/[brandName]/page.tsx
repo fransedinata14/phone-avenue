@@ -27,6 +27,8 @@ export default function KatalogMerekPage({
       oldPrice: "Rp 18,000,000",
       rating: "4.9/5",
       tag: "Premium",
+      image:
+        "https://www.apple.com/newsroom/images/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/article/Apple-iPhone-15-Pro-lineup-hero-230912_Full-Bleed-Image.jpg.large_2x.jpg",
     },
     {
       id: 2,
@@ -36,6 +38,8 @@ export default function KatalogMerekPage({
       oldPrice: "Rp 18,000,000",
       rating: "4.8/5",
       tag: "Premium",
+      image:
+        "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/114/MTA-158938197/samsung_samsung_galaxy_s24_ultra_5g_ram_12-256gb_-_garansi_resmi_full03_ghzmsoto.jpg",
     },
     {
       id: 3,
@@ -45,6 +49,8 @@ export default function KatalogMerekPage({
       oldPrice: "Rp 18,000,000",
       rating: "4.6/5",
       tag: "Premium",
+      image:
+        "https://www.planetgadget.store/media/wysiwyg/blog/post/g/a/galaxy_z_fold_5.jpg",
     },
     {
       id: 4,
@@ -54,6 +60,8 @@ export default function KatalogMerekPage({
       oldPrice: "Rp 12,000,000",
       rating: "4.8/5",
       tag: "Xiaomi",
+      image:
+        "https://gizmologi.id/wp-content/uploads/2023/10/Xioami-14-series-860x753.jpg",
     },
     {
       id: 5,
@@ -63,6 +71,8 @@ export default function KatalogMerekPage({
       oldPrice: "Rp 15,500,000",
       rating: "4.7/5",
       tag: "Sale",
+      image:
+        "https://www.apple.com/newsroom/images/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/article/Apple-iPhone-15-Pro-lineup-hero-230912_Full-Bleed-Image.jpg.large_2x.jpg",
     },
   ];
 
